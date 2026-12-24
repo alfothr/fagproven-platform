@@ -29,7 +29,8 @@ export function startPage() {
         Alternativt er det mulig å vippse. <br />
         <b>Hva med neste testblanken?</b> <br />
         For tiden i arbeid: <b>Vår 2024</b><br />
-        Forventet ferdigstillelsesdato: <b>31.05.2026 - 31.08.2026</b> <br />
+        Forventet ferdigstillelsesdato: <b>10.01.2027</b> <br />
+        Siste sjekk av raportere feilene: 24.12.2026 <br />
         Dette er frivillig projekt, så det tar tid.<br />
         Våren 2023 tester laget av <b>Liudmyla Naumenko.</b><br />
         Har spørsmål - ta gjerne kontakt via Telegram:
@@ -70,6 +71,14 @@ export function startPage() {
             value="host2023"
             name="testYear"
           /><label for="host2023">Høst 2023</label>
+        </li>
+        <li>
+          <input
+            type="radio"
+            id="var2024"
+            value="var2024"
+            name="testYear"
+          /><label for="host2023">Var 2024 (20% done) </label>
         </li>
         <li>
           <input

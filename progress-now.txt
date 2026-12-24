@@ -1,5 +1,3 @@
-host 2025 - last made 70
-
 to webm by copy-paste https://picflow.com/convert/png-to-webp
 
 ---
@@ -14,6 +12,24 @@ answer3: ""
 explanation3: ""
 rightAnswer: 
 ---
-image: "./img/host2025/5.webp"
+image: "./img/var2024/10.webp"
 alternativeRightAnswer: 
 notabene: ""
+
+Promt for Copilot:
+
+Jeg sender deg en test. Du må tilpasse testen til denne mønster. Ikke korigere spåket, kun tilpasse testen.
+
+Mønster:
+---
+question: ""
+answer0: ""
+explanation0: ""
+answer1: ""
+explanation1: ""
+answer2: ""
+explanation2: ""
+answer3: ""
+explanation3: ""
+rightAnswer: 
+---
