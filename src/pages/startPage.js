@@ -21,7 +21,6 @@ export function startPage() {
         I <u>eksamensmodus</u> får du ingen prøveløsning og det er
         tidsbegrensning på 4 timer (som i en virkelig eksamen). <br />
         På slutten kan du se resultatet sitt.<br />
-        Klikk på timer så det blir usynlig, klikk igjen for å se. <br />
         Tilgang til <u>Høst 2025</u> ved bidrag. Du velger selv
         hvor mye vil du gi. Pengene brukes for å bevare domain og hosting av
         nettsiden. <button id="payLink">Klikk</button>
@@ -30,9 +29,11 @@ export function startPage() {
         <b>Hva med neste testblanken?</b> <br />
         For tiden i arbeid: <b>Vår 2024</b><br />
         Forventet ferdigstillelsesdato: <b>10.01.2027</b> <br />
-        Siste sjekk av raportere feilene: 24.12.2026 <br />
+        Siste sjekk av raportere feilene: <b>24.12.2026</b><br />
         Dette er frivillig projekt, så det tar tid.<br />
         Våren 2023 tester laget av <b>Liudmyla Naumenko.</b><br />
+        Kilde til alle tester: https://www.uio.no/studier/program/medisin/tidligere-eksamensoppgaver/fagproven/<br/>
+        <b>Ingen KI ble brukt i denne appen.</b> <br />
         Har spørsmål - ta gjerne kontakt via Telegram:
         <a href="https://t.me/cat_scan">@cat-scan</a> <br />
         Eller e-mail:
@@ -78,7 +79,7 @@ export function startPage() {
             id="var2024"
             value="var2024"
             name="testYear"
-          /><label for="host2023">Var 2024 (20% done) </label>
+          /><label for="var2024">Var 2024 (20% done) </label>
         </li>
         <li>
           <input
