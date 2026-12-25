@@ -33,7 +33,7 @@ export function startPage() {
         Dette er frivillig projekt, så det tar tid.<br />
         Våren 2023 tester laget av <b>Liudmyla Naumenko.</b><br />
         Kilde til alle tester: https://www.uio.no/studier/program/medisin/tidligere-eksamensoppgaver/fagproven/<br/>
-        <b>Ingen KI ble brukt i denne appen.</b> <br />
+        <b>Ingen KI ble brukt i denne testbanken - kun ekte tester fra fagprøven.</b> <br />
         Har spørsmål - ta gjerne kontakt via Telegram:
         <a href="https://t.me/cat_scan">@cat-scan</a> <br />
         Eller e-mail:
@@ -79,7 +79,7 @@ export function startPage() {
             id="var2024"
             value="var2024"
             name="testYear"
-          /><label for="var2024">Var 2024 (20% done) </label>
+          /><label for="var2024">Var 2024 (40% done) </label>
         </li>
         <li>
           <input
