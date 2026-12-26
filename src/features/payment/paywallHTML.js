@@ -8,7 +8,7 @@ export function paywallDialog() {
   Please don't refresh/leave this page during the transfer operation. Operation will be processed and PIN showed after transaction is detected by script.
   It usually takes around 3 mins for transaction to be detected. A minimum amount of $1 is required for the script to work properly.
   If there are any problems don't hesitate to take contact with me :)
-  <a href="https://www.youtube.com/watch?v=6mCVqnJgKHs">Video from YouTube showing how to send using Binance.</a></br>
+  <a href="https://www.youtube.com/watch?v=6mCVqnJgKHs">Video from YouTube showing how to send crypto using Binance.</a></br>
   Merry Cristmas and Happy New 2027 Year! 🤗</br>
   <b>Important: Choose only USDT TRC20 network for the transaction.</b>
   </div></br>
