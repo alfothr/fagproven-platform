@@ -1,7 +1,7 @@
 export function paywallDialog() {
   return `
 <dialog id="pay">
-  <h3>Pay in USDT (TRC20)</h3>
+  <h3>Contribute 🧩</h3>
   <div id="messageForUser">Thank you for considering to support this project.❤️</br>
   Your contribution means a lot to me. It shows that people see value in this project and find it helpful in preparing for their exams.
   I'm suggesting cryptocurrency as a donation method because people using this application come from all around the world.</br>
